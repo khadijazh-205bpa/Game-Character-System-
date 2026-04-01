@@ -1,0 +1,16 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace ConsoleApp10
+{ 
+    
+      public class Heal : Skill
+   {
+       public override void UseSkill(Character character)
+            {
+            character.Health = character.Health + 20;
+            Console.WriteLine("Heal ist edildi, can artdi");
+            }
+        }
+}
